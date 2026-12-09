@@ -1,0 +1,8 @@
+# Core Python dependencies for the Brain Tumor Detection notebook
+tensorflow
+numpy
+pandas
+matplotlib
+pillow
+scikit-learn
+jupyter
