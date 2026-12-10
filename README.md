@@ -52,7 +52,7 @@ MRI images/
     └── class_2/
 ```
 
-## Recommended evaluation
+## Evaluation metrics
 
 Report more than accuracy:
 
@@ -66,12 +66,3 @@ Report more than accuracy:
 ## Limitations
 
 MRI datasets can contain sampling bias, class imbalance, labeling errors, and data leakage. A model trained for this project must not be used as a medical diagnostic system without clinical validation, external testing, regulatory review, and qualified medical oversight.
-
-## Future improvements
-
-- Remove hard-coded Google Drive paths.
-- Add a reproducible data-preparation script.
-- Add a `requirements.txt` file.
-- Add saved evaluation plots and a confusion matrix.
-- Document the dataset source and license.
-- Use a train/validation/test split with patient-level separation where applicable.
